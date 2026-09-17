@@ -28,4 +28,10 @@ Modern functioning equivalents: search engines, selected university links, resta
 
 ## Running and hosting
 
-Static HTML, CSS, and JavaScript. Serve this directory with any static web server. GitHub Pages publishes the repository root from the main branch. No build step or dependencies are required.
+Hosted independently at https://campuslive-umass.vercel.app/ through Vercel, deployed from this repository’s main branch. Framework: Other. No build step or dependencies. GitHub Pages is disabled.
+
+The historical homepage’s Customize Now button opens `today.html`: a modern UMass homepage with five AI launchers, Amherst weather, 12 curated dishes with ordering links, 94 current restaurant/campus menu listings, PVTA live tracking, dated downtown events, Collegian news, video, podcasts, and WMUA radio. Both versions support mobile browsers.
+
+`api/feed.js` is a Vercel Node function that refreshes six stories from the Collegian’s public RSS feed. A dated snapshot is available if the feed fails. Weather comes directly from Open-Meteo. Restaurant ordering, delivery eligibility, payment, and availability are handled by the linked ordering services. Featured events expire automatically; ongoing town, campus, and cinema calendars stay accessible.
+
+Sources and limitations are listed in the modern page’s About & sources dialog. Preferences and bookmarks stay in the visitor’s browser. No API keys, accounts, or credentials are stored in this repository.

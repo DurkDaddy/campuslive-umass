@@ -6,3 +6,5 @@
 .brand{overflow:hidden;background:url("campuslive-2008.jpg") -15px 0 no-repeat;clip-path:polygon(1px 27px,5px 21px,13px 18px,153px 0,262px 0,271px 51px,269px 61px,263px 65px,28px 95px,17px 94px,8px 87px)}.brand img{display:none}
 
 .quick-link.library b,.quick-link.health b,.quick-link.dining b,.quick-link.oit b{width:98px;height:21px;background-image:url("campuslive-2008.jpg");background-repeat:no-repeat;color:transparent;overflow:hidden;font-size:0}.quick-link.library b{background-position:-26px -499px}.quick-link.health b{background-position:-26px -594px}.quick-link.dining b{background-position:-133px -594px}.quick-link.oit b{background-position:-133px -500px}
+
+.welcome-banner .customize-today{font:inherit;font-size:12px;font-weight:bold;background:#fff;color:#881c1c;border:1px solid #bdbdbd;padding:6px 12px;text-decoration:none;border-radius:2px;white-space:nowrap}.welcome-banner .customize-today:hover{background:#fff4f4}
