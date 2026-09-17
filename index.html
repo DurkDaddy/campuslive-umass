@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CampusLIVE @ UMass Amherst — The College Homepage</title>
+  <meta name="description" content="The UMass Amherst CampusLIVE homepage, reconstructed from its 2008 archive. Campus links, search, news, and the original Amherst Food Finder.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='4' fill='%23881c1c'/%3E%3Ctext x='5' y='29' font-family='Arial' font-weight='bold' font-size='24' fill='white'%3ECL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="CampusLIVE home"><img src="campuslive-2008.jpg" alt="CampusLIVE"></a>
+      <div class="header-tools"><div class="topline"><span>Sunday August 31st, 2008 7:45pm</span><button data-dialog="sources">About this reconstruction</button></div>
+        <div class="login-row"><button class="new-user" data-dialog="login">New User? Register Here &gt;&gt;</button><div class="login-fields"><input aria-label="Archived email field" placeholder="Email" disabled><input aria-label="Archived password field" type="password" placeholder="Password" disabled><button data-dialog="login" class="old-button">Log In</button></div></div>
+        <div class="school-row"><h1>@ UMass Amherst</h1><nav aria-label="Main navigation"><button data-dialog="email">Email</button><a href="#food">Food</a><button data-dialog="tv">TV Listings</button><button data-dialog="customize">Customize</button></nav></div>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <section class="announcement" aria-label="Welcome"><div class="tabs"><span class="selected">Welcome!</span></div><div class="welcome-banner"><strong>The All New <span>Campus<b>LIVE</b></span> - Customize Yours</strong><button data-dialog="customize">Customize Now &gt;&gt;</button></div></section>
+    <div id="home-view" class="portal-grid">
+      <aside class="left-column">
+        <section class="module" id="weather-module"><div class="tabs"><span class="selected">01003</span><button data-dialog="weather">+add</button><button class="help" data-dialog="weather" aria-label="About archived weather">i</button></div><div class="box weather"><div class="weather-body"><span class="moon" aria-hidden="true">☾</span><div><strong>73°F</strong><span>23 °C</span></div><a href="https://www.weather.gov/" target="_blank" rel="noopener">More &gt;&gt;</a></div><div class="weather-bottom"><b>CLEAR</b><span>Archived weather · Aug. 31, 2008</span></div></div></section>
+        <section class="module"><div class="tabs"><span class="selected">Quick Links</span><button class="help" data-dialog="links" aria-label="About quick links">i</button></div><div class="box"><div class="link-category"><label class="sr-only" for="link-category">Quick link category</label><select id="link-category"><option value="umass">** UMass Amherst Links **</option><option value="sports">** UMass Amherst Sports **</option><option value="popular">Most Popular</option></select></div><div class="quick-links" id="quick-links"></div></div></section>
+      </aside>
+      <div class="center-column">
+        <section class="module"><div class="tabs search-tabs" role="tablist" aria-label="Search provider"></div><div class="box search-box"><form id="search-form" target="_blank" action="https://www.google.com/search"><div class="search-brand" aria-hidden="true"><span style="color:#4285f4">G</span><span style="color:#db4437">o</span><span style="color:#f4b400">o</span><span style="color:#4285f4">g</span><span style="color:#0f9d58">l</span><span style="color:#db4437">e</span></div><label class="sr-only" for="search-query">Search the web</label><input id="search-query" name="q" required autocomplete="off"><button class="search-submit">Search</button></form></div></section>
+        <section class="module"><div class="tabs news-tabs" role="tablist" aria-label="News source"></div><div class="box news-box"><h2 id="news-title">Daily Collegian</h2><ul id="news-list"></ul><div class="dateline">From the August 31, 2008 archive</div></div></section>
+        <section class="module" id="local-module"><div class="tabs"><span class="selected">Local Guide</span><button data-dialog="local-about">About</button><button data-dialog="add-business">+ Add A Business</button></div><div class="box"><div class="local-heading">Connecting UMass Students To Everything Around Campus</div><div class="local-links" id="local-links"></div></div></section>
+        <div class="archive-strip"><b>Back on campus.</b> Reconstructed from CampusLIVE’s 2008 UMass pages. <button data-dialog="sources">See the original sources &gt;&gt;</button></div>
+      </div>
+      <aside class="right-column">
+        <section class="facebook"><div class="facebook-heading">facebook <button data-dialog="facebook" aria-label="About Facebook connection">i</button></div><button class="facebook-panel" data-dialog="facebook"><span class="facebook-ghost" aria-hidden="true">▧ &nbsp; 1 new message<br>♧ &nbsp; 0 new pokes<br><br>Profile &nbsp;|&nbsp; Friends &nbsp;|&nbsp; Networks</span><strong>Login to CampusLIVE<br>to see live Facebook</strong></button></section>
+        <section class="module"><div class="tabs food-tabs"><button class="selected" data-food-tab="browse">Food Finder</button><button data-food-tab="favorites">My Favorites</button></div><div class="box food-box" id="food-widget"><h2>I'm hungry for...</h2><div class="food-choices"><a href="#food/delivery">Delivery</a><a href="#food/takeout">Take Out</a><a href="#food/dinein">Dine In</a><a href="#food">See All</a></div></div></section>
+      </aside>
+    </div>
+    <section id="food-view" hidden><div class="directory-top"><div><a href="#home">&lt;&lt; Back to Homepage</a><h2>Food Finder <span>@ UMass Amherst</span></h2></div><input type="search" id="restaurant-search" placeholder="Find a restaurant…" aria-label="Find a restaurant"></div><div class="directory-filters" aria-label="Restaurant service"><a href="#food" data-filter="all">All</a><a href="#food/delivery" data-filter="delivery">Delivery</a><a href="#food/dinein" data-filter="dinein">Dine In</a><a href="#food/takeout" data-filter="takeout">Take Out</a><a href="#food/favorites" data-filter="favorites">My Favorites</a></div><p class="directory-note">The original August 2008 directory. Listings and telephone numbers are historical.</p><div id="restaurant-list" class="restaurant-list"></div></section>
+  </main>
+  <footer><div class="footer-inner"><div><strong>CampusLIVE @ UMass Amherst</strong><p>The college homepage. Back to 2008.</p><span>Historical reconstruction · Not affiliated with UMass Amherst</span></div><div class="footer-links"><a href="#home">Home</a><button data-dialog="sources">About &amp; Sources</button><button data-dialog="customize">Customize</button><button id="reset-layout">Reset Layout</button></div></div></footer>
+  <dialog id="dialog"><div class="dialog-title"><h2 id="dialog-heading"></h2><button id="close-dialog" aria-label="Close dialog">×</button></div><div id="dialog-content"></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
