@@ -20,4 +20,34 @@
 @media(max-width:700px){.mobile-brand{display:flex;align-items:center;gap:9px;min-height:44px;min-width:0}.mobile-brand .tac-mark{flex-basis:43px;width:43px;height:36px;font-size:14px}.mobile-brand .mobile-wordmark{font-size:21px;letter-spacing:-.8px;white-space:nowrap}.mobile-brand>.campus-tag{margin-left:0;font-size:8px;letter-spacing:.7px;padding:4px 5px}.mobile-header{gap:8px;padding-inline:17px}.mobile-header .icon-button{flex:0 0 44px;min-height:44px}.provider,.prompt-ideas button,.filter-row button{min-height:44px}.bus-card select{font-size:16px}}
 @media(max-width:360px){.mobile-header{padding-inline:12px}.mobile-brand{gap:7px}.mobile-brand .mobile-wordmark{font-size:19px}.mobile-brand .tac-mark{flex-basis:40px;width:40px;font-size:13px}}
 
+/* Phone: campus photo leads the fold, and every primary control stays at least 44px. */
+@media(max-width:700px){
+  .start-grid{display:flex;flex-direction:column;gap:16px}
+  .weather-card{order:-1;display:block;width:100%;min-height:328px;border-radius:16px}
+  .weather-card>img{object-position:62% 64%}
+  .weather-card .campus-card-top{padding:16px 18px}
+  .weather-card .campus-card-bottom{top:auto;bottom:8px;left:18px;right:18px;display:block}
+  .weather-card #weather-content{display:block}
+  .weather-place{margin:0 0 2px}
+  .weather-temp{font-size:56px;letter-spacing:-3px}
+  .weather-stats{margin:8px 0 2px;gap:4px}
+  .weather-card .weather-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;max-width:none;margin-top:2px}
+  .weather-links a{min-height:44px;padding:8px 0!important;font-size:14px!important;display:inline-flex!important;align-items:center}
+  .weather-links a:last-child{font-size:12px!important}
+  .page-heading{margin-bottom:14px}
+  h1{font-size:30px;letter-spacing:-1.2px}
+  #ai-submit,.food-mode button,.media-action,.text-link,.craving-chips button,.quick-strip>a,.dish-order,.filter-row button,.primary-button,.subtle-button{min-height:44px}
+  .quick-strip>a{min-height:52px}
+  .filter-row button{min-width:44px}
+  .food-mode button{min-height:48px}
+  .text-link{padding:6px 0}
+  #food-view::before{content:"";display:block;height:196px;margin:0 -19px 16px;background:linear-gradient(180deg,rgba(12,22,18,.16) 8%,rgba(12,22,18,.55)),url("campus-today.jpg") 80% 84%/190% auto no-repeat}
+  .bookmark{width:44px;height:44px}
+  #feed-view .feed-toolbar{margin-bottom:4px}
+  .media-action{padding:6px 0}
+  .mobile-header{height:60px;padding-block:8px}
+  .mobile-nav a{min-height:48px}
+  .radio-art,.podcast-art,.story-art,.media-visual{overflow:hidden}
+}
+
 .brand small{white-space:nowrap;font-size:7px;letter-spacing:1px}
