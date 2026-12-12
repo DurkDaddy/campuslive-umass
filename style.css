@@ -8,3 +8,72 @@
 .quick-link.library b,.quick-link.health b,.quick-link.dining b,.quick-link.oit b{width:98px;height:21px;background-image:url("campuslive-2008.jpg");background-repeat:no-repeat;color:transparent;overflow:hidden;font-size:0}.quick-link.library b{background-position:-26px -499px}.quick-link.health b{background-position:-26px -594px}.quick-link.dining b{background-position:-133px -594px}.quick-link.oit b{background-position:-133px -500px}
 
 .welcome-banner .customize-today{font:inherit;font-size:12px;font-weight:bold;background:#fff;color:#881c1c;border:1px solid #bdbdbd;padding:6px 12px;text-decoration:none;border-radius:2px;white-space:nowrap}.welcome-banner .customize-today:hover{background:#fff4f4}
+
+/* Phone layout: compact masthead, tappable nav, and a campus photo in the welcome band. Desktop rules above stay as they are. */
+@media(max-width:580px){
+  body{overflow-wrap:break-word}
+  .portal-grid,.left-column,.center-column,.right-column,.module,.box,.tabs{min-width:0;max-width:100%}
+  .masthead{padding-bottom:12px}
+  .header-inner{max-width:calc(100% - 20px)}
+  .brand{width:min(273px,100%);max-width:100%}
+  .header-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 8px}
+  .topline,.login-row{width:auto;height:auto;min-height:44px;padding:0;justify-content:center}
+  .topline button,.old-button{min-height:44px;padding:10px 12px;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+  .login-fields{gap:0}
+  .login-fields input{display:none}
+  .old-button{background:#fff;color:#333;border-radius:2px}
+  .school-row{width:100%;flex-direction:column;align-items:stretch;gap:8px;padding:2px 0 0}
+  .school-row h1{font-size:18px;line-height:1.2}
+  .school-row nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+  .school-row nav a,.school-row nav button{min-height:44px;padding:8px 10px;font-size:15px;letter-spacing:0;line-height:1.15;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:3px}
+  .school-row nav a:hover,.school-row nav button:hover{text-decoration:none;background:rgba(255,255,255,.24)}
+  .page{max-width:calc(100% - 20px)}
+  .announcement{margin-bottom:16px}
+  .welcome-banner{position:relative;min-height:196px;padding:18px 16px 16px;border:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:12px;background:linear-gradient(180deg,rgba(42,8,10,.18) 0%,rgba(42,8,10,.5) 46%,rgba(42,8,10,.9)),url("campus-today.jpg") 70% 78%/175% auto no-repeat;color:#fff}
+  .welcome-banner>strong{position:relative;color:#fff;font-size:22px;line-height:1.25;text-align:left;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+  .welcome-banner strong span{color:#ffd7d7}
+  .welcome-banner strong b{color:#fff}
+  .welcome-banner .customize-today{position:relative;min-height:44px;padding:0 18px;font-size:15px;display:inline-flex;align-items:center;background:#fff;color:var(--school);border:0;border-radius:22px;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+  .welcome-banner .customize-today:hover{background:#fff4f4}
+  .tabs{max-width:100%}
+  .tabs button,.tabs>span{min-height:44px;padding:8px 12px;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+  .announcement .tabs>span{min-height:0;padding:4px 8px;font-size:12px}
+  .tabs .help,.facebook-heading button{width:44px;height:44px;font-size:18px;line-height:42px;flex:0 0 44px}
+  .facebook-heading{height:auto;min-height:48px;display:flex;align-items:center;justify-content:space-between}
+  .facebook-heading button{float:none;margin:0}
+  .news-tabs,.food-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;-webkit-overflow-scrolling:touch}
+  .news-tabs::-webkit-scrollbar,.food-tabs::-webkit-scrollbar{display:none}
+  .news-tabs button,.food-tabs button{flex:0 0 auto}
+  .search-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible}
+  .search-tabs button{min-width:0;width:100%;padding:8px 4px;font-size:12px;white-space:nowrap}
+  .search-box{height:auto;min-height:76px;padding:12px}
+  .search-box form{gap:8px}
+  .search-box input{height:44px;font-size:16px}
+  .search-submit{min-height:44px;padding:8px 14px}
+  .news-box{padding:12px 12px 8px}
+  .news-box h2{font-size:24px;line-height:1.25}
+  .news-box li{margin:0;padding-left:14px}
+  .news-box a{display:flex;align-items:center;min-height:44px;padding:10px 0;line-height:1.35}
+  .link-category select{height:44px;font-size:16px}
+  .local-links{grid-template-columns:1fr;gap:0;padding:6px 12px}
+  .local-links a{min-height:44px;font-size:15px;white-space:normal;padding:6px 0}
+  .food-choices{gap:10px}
+  .food-choices a{min-height:48px;display:flex;align-items:center;justify-content:center;font-size:16px}
+  .archive-strip{line-height:1.5}
+  .archive-strip button{min-height:44px;padding:8px 2px;font-size:15px}
+  .footer-links{gap:4px 16px}
+  .footer-links a,.footer-links button{min-height:44px;display:inline-flex;align-items:center;font-size:15px}
+  #food-view::before{content:"";display:block;height:168px;margin:0 0 14px;background:linear-gradient(180deg,rgba(40,8,10,.12),rgba(40,8,10,.28)),url("campus-today.jpg") 62% 76%/165% auto no-repeat;border:1px solid var(--edge)}
+  .directory-top a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;font-size:15px}
+  .directory-top h2{font-size:28px;line-height:1.15;margin:4px 0 14px}
+  .directory-top input{min-height:44px;font-size:16px;padding:10px 12px}
+  .directory-filters{gap:6px}
+  .directory-filters a{min-height:44px;min-width:44px;padding:8px 14px;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+  .favorite-toggle{width:44px;height:44px;top:6px;right:6px;font-size:26px}
+  .restaurant-card h3{margin-right:44px}
+  .restaurant-card .details{min-height:44px;display:inline-flex;align-items:center;padding:8px 14px}
+  .dialog-title button{min-width:44px;min-height:44px}
+  #dialog-content .email-grid{grid-template-columns:1fr}
+  #dialog-content .email-grid a{min-height:44px}
+  #dialog-content .primary-button{min-height:44px}
+}
